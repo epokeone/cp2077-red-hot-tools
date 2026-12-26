@@ -18,6 +18,7 @@ For greater convenience it integrates with other tools:
 ### Compatibility
 
 - Cyberpunk 2077 2.21
+- Cyberpunk 2077 2.51 (experimental community Lua preview, using the official BETA14 DLL)
 - [ArchiveXL](https://github.com/psiberx/cp2077-archive-xl) 1.21.0+
 - [Cyber Engine Tweaks](https://github.com/yamashi/CyberEngineTweaks) 1.35.0+
 - [redscript](https://github.com/jac3km4/redscript) 0.5.25+
